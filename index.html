@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Jaipur — The Pink City</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,400;0,600;0,800;1,400;1,600&family=Cormorant+Garamond:ital,wght=0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght=300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo">JAIPUR<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#places">Places</a></li>
+            <li><a href="#food">Cuisine</a></li>
+            <li><a href="#festivals">Festivals</a></li>
+            <li><a href="#tips">Travel Tips</a></li>
+            <li><a href="#map">Map</a></li>
+        </ul>
+        <a href="#places" class="nav-cta">Start Exploring</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Rajasthan, India — The Pink City</p>
+            <h1 class="hero-title">
+                Made by<br/>
+                <em>Tradition.</em><br/> Chosen by Soul.
+            </h1>
+            <p class="hero-sub">Jaipur — where royal forts whisper centuries of history, bazaars burst with colour, and every stone tells a story of pride and craftsmanship.</p>
+            <div class="hero-btns">
+                <a href="#places" class="btn-primary">Explore the City</a>
+                <a href="#food" class="btn-outline">Taste the Culture</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats">
+        <div class="stat-item stagger-child reveal">
+            <div class="stat-num">300+</div>
+            <div class="stat-label">Years of History</div>
+        </div>
+        <div class="stat-item stagger-child reveal">
+            <div class="stat-num">3</div>
+            <div class="stat-label">UNESCO Sites</div>
+        </div>
+        <div class="stat-item stagger-child reveal">
+            <div class="stat-num">48°C</div>
+            <div class="stat-label">Summer Peak Temp</div>
+        </div>
+        <div class="stat-item stagger-child reveal">
+            <div class="stat-num">12M+</div>
+            <div class="stat-label">Visitors Annually</div>
+        </div>
+    </div>
+
+    <!-- INTRO -->
+    <section>
+        <div class="intro">
+            <div class="intro-img-wrap reveal">
+                <img class="intro-img" src="hawamahal.jpg" alt="Hawa Mahal Jaipur" />
+                <div class="intro-badge">
+                    <div class="num">1727</div>
+                    <div class="lbl">Founded by Jai Singh II</div>
+                </div>
+                <div class="intro-stripe"></div>
+            </div>
+            <div class="intro-text reveal">
+                <p class="section-tag">About the Pink City</p>
+                <h2 class="section-title">A City Built for <em>Royalty</em></h2>
+                <p class="section-body">
+                    Founded by Maharaja Sawai Jai Singh II in 1727, Jaipur was India's first planned city — laid out in a distinct grid system based on Vedic architecture principles. Originally dressed in white and yellow hues, the iconic uniform terracotta-pink facade was
+                    commissioned down the line in **1876** by Maharaja Sawai Ram Singh to welcome Albert Edward, Prince of Wales.
+                    <br/><br/> Today, Jaipur stands as the monumental gateway of Rajasthan — a living museum of majestic forts, ancient observatories, and vibrant heritage that continues to capture hearts globally.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLACES GRID -->
+    <section class="places" id="places">
+        <div class="places-inner">
+            <div class="places-header">
+                <div>
+                    <p class="section-tag">Iconic Landmarks</p>
+                    <h2 class="section-title">Places That<br/><em>Carry a Story</em></h2>
+                </div>
+                <a href="#map" class="btn-outline" style="color:var(--text); border-color:var(--rust);">See on Map</a>
+            </div>
+            <div class="places-grid">
+
+                <!-- Featured -->
+                <div class="place-card featured stagger-child reveal">
+                    <div class="place-img-wrap">
+                        <span class="place-category">Fort &amp; Palace</span>
+                        <img class="place-img" src="amerfort.jpg" alt="Amer Fort" />
+                    </div>
+                    <div class="place-body">
+                        <div class="place-name">Amer Fort</div>
+                        <div class="place-desc">A UNESCO World Heritage Site majestically sitting on the hills of Amer. This 16th-century fortress beautifully blends Rajput and Mughal architectural styles, housing the shimmering mirror mosaics of the Sheesh Mahal.</div>
+                        <div class="place-meta">
+                            <div class="place-rating">★★★★★ <span>(48,000+ reviews)</span></div>
+                            <a href="#" class="place-link">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="place-card stagger-child reveal">
+                    <div class="place-img-wrap">
+                        <span class="place-category">Architecture</span>
+                        <img class="place-img" src="hawamahal.jpg" alt="Hawa Mahal" />
+                    </div>
+                    <div class="place-body">
+                        <div class="place-name">Hawa Mahal</div>
+                        <div class="place-desc">The "Palace of Winds" — designed with 953 intricate jharokhas (small lattice windows) that allowed royal ladies to observe festive streets without being seen, creating a cooling draft across the interior.</div>
+                        <div class="place-meta">
+                            <div class="place-rating">★★★★★ <span>(62,000+ reviews)</span></div>
+                            <a href="#" class="place-link">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="place-card stagger-child reveal">
+                    <div class="place-img-wrap">
+                        <span class="place-category">Royal Palace</span>
+                        <img class="place-img" src="city.png" alt="City Palace" />
+                    </div>
+                    <div class="place-body">
+                        <div class="place-name">City Palace</div>
+                        <div class="place-desc">A gorgeous royal sanctuary sitting at the center of the old city layout. Blending Mughal and European courtyards, parts serve as a curated historical museum while others remain the private residence of Jaipur's royals.</div>
+                        <div class="place-meta">
+                            <div class="place-rating">★★★★☆ <span>(35,000+ reviews)</span></div>
+                            <a href="#" class="place-link">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="place-card stagger-child reveal">
+                    <div class="place-img-wrap">
+                        <span class="place-category">Observatory</span>
+                        <img class="place-img" src="jantar.png" alt="Jantar Mantar" />
+                    </div>
+                    <div class="place-body">
+                        <div class="place-name">Jantar Mantar</div>
+                        <div class="place-desc">A UNESCO-listed architectural wonderland completed in 1734. It features 19 astronomical stone instruments, including the world’s largest stone sundial, used to accurately track constellations.</div>
+                        <div class="place-meta">
+                            <div class="place-rating">★★★★★ <span>(29,000+ reviews)</span></div>
+                            <a href="#" class="place-link">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="place-card stagger-child reveal">
+                    <div class="place-img-wrap">
+                        <span class="place-category">Fort</span>
+                        <img class="place-img" src="nar.png" alt="Nahargarh Fort" />
+                    </div>
+                    <div class="place-body">
+                        <div class="place-name">Nahargarh Fort</div>
+                        <div class="place-desc">Standing guard over the edge of the Aravalli Hills, Nahargarh (Tiger Fort) provides sweeping, breathtaking aerial views of the entire grid-patterned city below. Exceptional around dusk.</div>
+                        <div class="place-meta">
+                            <div class="place-rating">★★★★☆ <span>(22,000+ reviews)</span></div>
+                            <a href="#" class="place-link">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="place-card stagger-child reveal">
+                    <div class="place-img-wrap">
+                        <span class="place-category">Market</span>
+                        <img class="place-img" src="johari.png" alt="Johari Bazaar" />
+                    </div>
+                    <div class="place-body">
+                        <div class="place-name">Johari Bazaar</div>
+                        <div class="place-desc">The traditional heart of gem and jewelry trade in Jaipur. Famed globally for its exquisite handmade Kundan, Meenakari enamel art, and hand-cut precious stones that display true generations of craftsmanship.</div>
+                        <div class="place-meta">
+                            <div class="place-rating">★★★★☆ <span>(18,000+ reviews)</span></div>
+                            <a href="#" class="place-link">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PARALLAX BANNER -->
+    <div class="parallax-banner">
+        <div class="parallax-content reveal">
+            <h2>More Than a City —<br/><em>It's Living History</em></h2>
+            <p>Every alley, every courtyard, every carved stone of Jaipur breathes the spirit of its Rajput legacy.</p>
+            <a href="#food" class="btn-primary">Discover the Cuisine</a>
+        </div>
+    </div>
+
+    <!-- FOOD SECTION -->
+    <section id="food">
+        <div class="food-section">
+            <p class="section-tag">Jaipur on the Plate</p>
+            <h2 class="section-title">Cuisine that <em>Tells a Story</em></h2>
+            <div class="food-grid">
+                <div class="food-list">
+                    <div class="food-item stagger-child reveal">
+                        <div class="food-emoji">🫓</div>
+                        <div>
+                            <div class="food-name">Dal Baati Churma</div>
+                            <div class="food-info">The timeless foundation of Rajasthani dining — baked wheat baatis soaked in rich ghee, served with slow-cooked spiced lentils and sweet churma mixture.</div>
+                        </div>
+                    </div>
+                    <div class="food-item stagger-child reveal">
+                        <div class="food-emoji">🍢</div>
+                        <div>
+                            <div class="food-name">Laal Maas</div>
+                            <div class="food-info">A famous, intense mutton curry layered with local Mathania chili peppers, capturing a robust and aromatic profile rooted in royal hunting traditions.</div>
+                        </div>
+                    </div>
+                    <div class="food-item stagger-child reveal">
+                        <div class="food-emoji">🥣</div>
+                        <div>
+                            <div class="food-name">Ghevar</div>
+                            <div class="food-info">A disc-shaped honeycombed sweet native to Rajasthan, delicately fried, drenched in saffron syrup, and traditionally crowned with dense Rabri and chopped pistachios.</div>
+                        </div>
+                    </div>
+                    <div class="food-item stagger-child reveal">
+                        <div class="food-emoji">🥤</div>
+                        <div>
+                            <div class="food-name">Lassi &amp; Masala Chai</div>
+                            <div class="food-info">Indulge in thick, creamy yogurt lassi mixed in clay kulhads on MI Road, alongside spicy, comforting ginger-cardamom tea varieties lining old market lanes.</div>
+                        </div>
+                    </div>
+                    <div class="food-item stagger-child reveal">
+                        <div class="food-emoji">🫙</div>
+                        <div>
+                            <div class="food-name">Pyaaz Kachori</div>
+                            <div class="food-info">Flaky, golden-fried pastry shells loaded with a savory, heavily spiced onion and herb mix. A quintessential morning staple found across town.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="food-img-wrap reveal">
+                    <img class="food-img" src="dalbati.png" alt="Rajasthani Cuisine Thali" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY STRIP -->
+    <div class="gallery-strip" aria-hidden="true">
+        <div class="gallery-track" id="galleryTrack">
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="hawamahal.jpg" alt="Hawa Mahal" />
+                <div class="gallery-caption">Hawa Mahal</div>
+            </div>
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="amerfort.jpg" alt="Amer Fort" />
+                <div class="gallery-caption">Amer Fort</div>
+            </div>
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="city.png" alt="City Palace" />
+                <div class="gallery-caption">City Palace</div>
+            </div>
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="nar.png" alt="Nahargarh Fort" />
+                <div class="gallery-caption">Nahargarh Fort</div>
+            </div>
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="jantar.png" alt="Jantar Mantar" />
+                <div class="gallery-caption">Jantar Mantar</div>
+            </div>
+            <!-- Duplicate for seamless scroll -->
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="hawamahal.jpg" alt="Hawa Mahal" />
+                <div class="gallery-caption">Hawa Mahal</div>
+            </div>
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="amerfort.jpg" alt="Amer Fort" />
+                <div class="gallery-caption">Amer Fort</div>
+            </div>
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="city.png" alt="City Palace" />
+                <div class="gallery-caption">City Palace</div>
+            </div>
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="nar.png" alt="Nahargarh Fort" />
+                <div class="gallery-caption">Nahargarh Fort</div>
+            </div>
+            <div class="gallery-img-wrap">
+                <img class="gallery-img" src="jantar.png" alt="Jantar Mantar" />
+                <div class="gallery-caption">Jantar Mantar</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FESTIVALS -->
+    <section class="festivals" id="festivals">
+        <div class="fest-inner">
+            <p class="section-tag">Culture &amp; Celebrations</p>
+            <h2 class="section-title">Festivals that<br/><em>Ignite the City</em></h2>
+            <div class="fest-grid">
+                <div class="fest-card stagger-child reveal">
+                    <span class="fest-icon">🪁</span>
+                    <div class="fest-month">January</div>
+                    <div class="fest-name">Makar Sankranti</div>
+                    <div class="fest-desc">The open skies turn into a vibrant canvas with thousands of cascading kites, driven by competitive rooftop sound setups and local sesame brittle.</div>
+                </div>
+                <div class="fest-card stagger-child reveal">
+                    <span class="fest-icon">💃</span>
+                    <div class="fest-month">July-August</div>
+                    <div class="fest-name">Teej Festival</div>
+                    <div class="fest-desc">Celebrating the arrival of monsoons, this grand festival involves colorful processions of Goddess Parvati through the old city, folk performances, and swinging under trees.</div>
+                </div>
+                <div class="fest-card stagger-child reveal">
+                    <span class="fest-icon">🎭</span>
+                    <div class="fest-month">February</div>
+                    <div class="fest-name">Jaipur Literature Festival</div>
+                    <div class="fest-desc">Famed as the greatest literary show on earth, it gathers worldwide book prize authors, historians, and art lovers within historic palace settings.</div>
+                </div>
+                <div class="fest-card stagger-child reveal">
+                    <span class="fest-icon">🎆</span>
+                    <div class="fest-month">October–November</div>
+                    <div class="fest-name">Diwali</div>
+                    <div class="fest-desc">The entire Walled City markets are beautifully uniform-illuminated in glowing displays. Watching the lights from Nahargarh summit is an absolute bucket-list event.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAVEL TIPS -->
+    <section id="tips">
+        <div class="tips">
+            <div class="tips-header">
+                <p class="section-tag">Traveller's Guide</p>
+                <h2 class="section-title">Before You Go —<br/><em>Know This</em></h2>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card stagger-child reveal">
+                    <span class="tip-num">01</span>
+                    <span class="tip-icon">🌤️</span>
+                    <div class="tip-title">Best Time to Visit</div>
+                    <div class="tip-text">October to March is ideal — cool, clear skies perfect for sightseeing. Avoid May–June (temperatures cross 45°C). The monsoon (July–Sept) brings dramatic skies and lush forts.</div>
+                </div>
+                <div class="tip-card stagger-child reveal">
+                    <span class="tip-num">02</span>
+                    <span class="tip-icon">🚗</span>
+                    <div class="tip-title">Getting Around</div>
+                    <div class="tip-text">Auto-rickshaws, cycle rickshaws, and app-based cabs (Ola/Uber) are widely available. For forts, hire a driver for the day. Jaipur Metro covers the main corridor seamlessly.</div>
+                </div>
+                <div class="tip-card stagger-child reveal">
+                    <span class="tip-num">03</span>
+                    <span class="tip-icon">👗</span>
+                    <div class="tip-title">Dress Modestly</div>
+                    <div class="tip-text">Cover shoulders and knees at temples and palaces. A light dupatta or scarf is useful for women. Rajasthani block-prints make wonderful souvenirs too — wear local!</div>
+                </div>
+                <div class="tip-card stagger-child reveal">
+                    <span class="tip-num">04</span>
+                    <span class="tip-icon">💰</span>
+                    <div class="tip-title">Budgeting</div>
+                    <div class="tip-text">Budget travellers can manage on ₹1,500–2,500/day. Heritage hotels range from budget up to luxury. Consider getting composite entry tickets for key government monuments.</div>
+                </div>
+                <div class="tip-card stagger-child reveal">
+                    <span class="tip-num">05</span>
+                    <span class="tip-icon">🛍️</span>
+                    <div class="tip-title">Shopping Tips</div>
+                    <div class="tip-text">Polite bargaining is normal in open bazaars. Bapu Bazaar is perfect for textiles, while Tripolia Bazaar specializes in authentic lac bangles and metal craft.</div>
+                </div>
+                <div class="tip-card stagger-child reveal">
+                    <span class="tip-num">06</span>
+                    <span class="tip-icon">🍽️</span>
+                    <div class="tip-title">Food Safety</div>
+                    <div class="tip-text">Stick to busy local eateries and prominent heritage sweet shops with fresh daily stock. Try standard thalis to sample diverse Rajasthani sides in a safe dining format.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP SECTION -->
+    <section class="map-section" id="map">
+        <div class="map-inner">
+            <div>
+                <p class="section-tag">Find Your Way</p>
+                <h2 class="section-title">Jaipur on the <em>Map</em></h2>
+                <p class="section-body" style="margin-bottom:32px;">
+                    Jaipur is located in north-eastern Rajasthan, about 280 km from Delhi. The Walled City (Old City) contains most historic sites within a walkable radius.
+                </p>
+                <div style="display:flex;flex-direction:column;gap:14px;">
+                    <div style="display:flex;gap:14px;align-items:center;font-size:14px;color:var(--text2);">
+                        <span style="color:var(--rust);font-size:20px;">✈️</span> Jaipur International Airport — 12 km from city centre
+                    </div>
+                    <div style="display:flex;gap:14px;align-items:center;font-size:14px;color:var(--text2);">
+                        <span style="color:var(--rust);font-size:20px;">🚂</span> Jaipur Junction Railway Station — Central connectivity
+                    </div>
+                    <div style="display:flex;gap:14px;align-items:center;font-size:14px;color:var(--text2);">
+                        <span style="color:var(--rust);font-size:20px;">🚌</span> Sindhi Camp Bus Stand — Inter-state hub
+                    </div>
+                    <div style="display:flex;gap:14px;align-items:center;font-size:14px;color:var(--text2);">
+                        <span style="color:var(--rust);font-size:20px;">🛺</span> Pink City e-rickshaws — eco-friendly heritage rides
+                    </div>
+                </div>
+            </div>
+            <div class="map-embed">
+                <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=75.7500%2C26.8200%2C75.9200%2C26.9400&layer=mapnik&marker=26.9124%2C75.7873" title="Jaipur Map" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <div class="footer-logo">JAIPUR<span>.</span></div>
+                <p class="footer-tagline">Explore the Pink City — where royal history, vivid culture, and warm hospitality await at every turn.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Places</h4>
+                <ul>
+                    <li><a href="#places">Amer Fort</a></li>
+                    <li><a href="#places">Hawa Mahal</a></li>
+                    <li><a href="#places">City Palace</a></li>
+                    <li><a href="#places">Jantar Mantar</a></li>
+                    <li><a href="#places">Nahargarh Fort</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Experiences</h4>
+                <ul>
+                    <li><a href="#">Heritage Walk</a></li>
+                    <li><a href="#">Cooking Classes</a></li>
+                    <li><a href="#">Block Printing</a></li>
+                    <li><a href="#">Bazaar Trails</a></li>
+                    <li><a href="#">Hot Air Balloon</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Travel Info</h4>
+                <ul>
+                    <li><a href="#">Getting There</a></li>
+                    <li><a href="#">Where to Stay</a></li>
+                    <li><a href="#">Festivals Calendar</a></li>
+                    <li><a href="#">Safety Tips</a></li>
+                    <li><a href="#">Emergency Contacts</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Explore Jaipur. Crafted with love for the Pink City.</span>
+            <span>Rajasthan, India 🏯</span>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
